@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply antialiased font-sans bg-[#faf6f0] text-stone-800 selection:bg-orange-100 selection:text-orange-950;
+  }
+
+  /* Custom warm scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-[#faf6f0];
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-orange-200/80 rounded-full hover:bg-orange-300 transition-colors;
+  }
+}
+
+/* Subtle glowing animations */
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.15;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.3;
+    transform: scale(1.05);
+  }
+}
+
+.glow-overlay {
+  position: absolute;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(249, 115, 22, 0.08) 0%, transparent 70%);
+  animation: pulseGlow 8s infinite ease-in-out;
+}
+

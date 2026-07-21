@@ -1,0 +1,6 @@
+{
+  "name": "Zero Trust Deception Model",
+  "description": "An Adaptive Zero Trust security model demonstrating shadow environment routing, real-time alert logs, dynamic threat scoring, and Gemini AI-generated attacker behavior analysis reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
